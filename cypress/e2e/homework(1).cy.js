@@ -33,7 +33,7 @@ describe('registration case', () => {
     cy.get('[data-qa="continue-button"]').click();
 
 
-    
+    ///
 
 
 
