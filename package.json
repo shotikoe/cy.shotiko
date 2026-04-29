@@ -1,0 +1,23 @@
+{
+  "name": "cy.shotiko",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/shotikoe/cy.shotiko#readme",
+  "bugs": {
+    "url": "https://github.com/shotikoe/cy.shotiko/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shotikoe/cy.shotiko.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "cypress": "^15.14.1"
+  }
+}
