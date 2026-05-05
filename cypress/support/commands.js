@@ -23,3 +23,9 @@
 //
 // -- This will overwrite an existing command --
 // Cypress.Commands.overwrite('visit', (originalFn, url, options) => { ... })
+Cypress.Commands.add('login', (username, password) => {
+  cy.visit('https://automationteststore.com/index.php?rt=account/login')
+  cy.get('[name="loginname"]').type(username)
+  cy.get('[name="password"]').type(password)
+  cy.get('[type="submit"]').eq(1).click()
+})
