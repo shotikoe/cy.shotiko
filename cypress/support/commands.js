@@ -29,3 +29,9 @@ Cypress.Commands.add('login', (username, password) => {
   cy.get('[name="password"]').type(password)
   cy.get('[type="submit"]').eq(1).click()
 })
+Cypress.Commands.add('loginUser', (email, password) => {
+  cy.visit('https://automationexercise.com/login')
+  cy.get('[data-qa="login-email"]').type(email)
+  cy.get('[data-qa="login-password"]').type(password)
+  cy.get('[data-qa="login-button"]').click()
+})
